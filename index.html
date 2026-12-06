@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3f1f7"><title>YUKSEONGJI.exe — Dream Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="top">
+ <a class="brand" href="#home">LOOKISM<span>YUKSEONGJI DREAM ARCHIVE</span></a>
+ <nav><a href="#home">HOME</a><a href="#world">WORLD</a><a href="#memory">MEMORY</a><a href="#play">PLAYGROUND</a></nav>
+ <div class="top-actions"><span class="online"><i></i> SYSTEM ONLINE</span><button id="themeBtn" class="icon-btn" title="테마 변경">◐</button></div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy"><p class="micro">PERSONAL UNIVERSE / NO. 001</p><h1>YUK<br><em>SEONGJI</em><span class="dot">.</span></h1><p class="hero-desc">어떤 세계의 끝에서도<br>너를 다시 찾아낼 수 있도록.</p><div class="hero-links"><a href="#world" class="pill primary">ENTER THE ARCHIVE ↗</a><button class="pill ghost" id="randomLine">오늘의 한마디 ↻</button></div><p class="random-output" id="randomOutput">“너와 나 사이에 저장된 장면들.”</p></div>
+ <div class="orbit-wrap"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"><div class="core-inner"><span>YSJ</span><small>01 / DREAM</small></div></div><span class="orbit-tag tag-one">MEMORY / 01</span><span class="orbit-tag tag-two">LOVE.exe</span><span class="orbit-tag tag-three">∞</span><span class="spark s1">✳</span><span class="spark s2">✧</span></div>
+ <div class="hero-foot"><span>BUILD YOUR OWN UNIVERSE</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+
+<section class="dashboard" id="world">
+ <div class="section-top"><div><p class="micro">CONTROL ROOM / 01</p><h2>Welcome to <em>our world.</em></h2></div><span class="status-chip">● PRIVATE ARCHIVE</span></div>
+ <div class="dash-grid">
+  <article class="panel dday-panel"><div class="panel-head"><span>01 / D-DAY COUNTER</span><button class="tiny-btn" id="editDate">EDIT ↗</button></div><p class="panel-label">SINCE THE DAY WE MET</p><div class="dday" id="dday">D+000</div><p class="subtle" id="dateLabel">기념일을 설정해 줘.</p><div class="date-edit" id="dateEdit"><input type="date" id="dateInput"><button id="saveDate" class="mini-action">SAVE</button></div><div class="panel-foot">EVERY DAY IS A NEW PAGE <span>♡</span></div></article>
+  <article class="panel signal-panel"><div class="panel-head"><span>02 / DAILY SIGNAL</span><span class="live">LIVE</span></div><div class="signal-orb">✧</div><p class="signal-text" id="signalText">오늘의 신호를 수신해 볼까?</p><button class="wide-action" id="signalBtn">RECEIVE SIGNAL <span>↗</span></button></article>
+  <article class="panel quick-panel"><div class="panel-head"><span>03 / QUICK ACCESS</span><span>6 MODULES</span></div><div class="quick-grid">
+   <button data-open="storyModal"><b>↗</b><span>STORY</span></button><button data-open="memoryModal"><b>＋</b><span>ADD MEMORY</span></button><button id="spinShortcut"><b>◉</b><span>ROULETTE</span></button><button data-open="galleryModal"><b>▧</b><span>GALLERY</span></button><button data-open="secretModal"><b>⌁</b><span>SECRET</span></button><button id="randomLine2"><b>⤨</b><span>SHUFFLE</span></button>
+  </div></article>
+  <article class="panel ticker-panel"><div class="panel-head"><span>04 / CURRENT THOUGHT</span><span class="tiny-mono">AUTO REFRESH</span></div><p class="ticker-quote" id="tickerQuote">“가끔은 아무 말 없이 곁에 있는 것만으로 충분해.”</p><button class="text-action" id="nextQuote">NEXT THOUGHT ↻</button></article>
+ </div>
+</section>
+
+<section class="memory-section" id="memory"><div class="section-top"><div><p class="micro">PERSONAL LOG / 02</p><h2>Collected <em>moments.</em></h2></div><button class="pill primary" data-open="memoryModal">＋ ADD NEW MEMORY</button></div>
+ <div class="memory-tools"><span id="memoryCount">0 RECORDS SAVED</span><span>CLICK A CARD TO FLIP IT ↻</span></div><div class="memory-grid" id="memoryGrid">
+  <button class="memory-card" data-front="FIRST MEETING" data-back="모든 이야기는 작은 우연에서 시작된다."><span>LOG 001</span><b>FIRST<br>MEETING</b><small>CLICK TO REVEAL ↗</small></button>
+  <button class="memory-card" data-front="AFTER SCHOOL" data-back="평범했던 하굣길이 특별해진 날."><span>LOG 002</span><b>AFTER<br>SCHOOL</b><small>CLICK TO REVEAL ↗</small></button>
+  <button class="memory-card" data-front="YOUR SMILE" data-back="오래도록 기억하고 싶은 순간."><span>LOG 003</span><b>YOUR<br>SMILE</b><small>CLICK TO REVEAL ↗</small></button>
+ </div>
+</section>
+
+<section class="play-section" id="play"><div class="section-top"><div><p class="micro">INTERACTIVE LAB / 03</p><h2>Let's <em>play.</em></h2></div><span class="status-chip">CHOOSE YOUR FATE</span></div>
+ <div class="play-grid">
+  <article class="panel roulette-panel"><div class="panel-head"><span>01 / DESTINY ROULETTE</span><span>RANDOM EVENT</span></div><div class="wheel-area"><div class="wheel-pointer">▼</div><div class="wheel" id="wheel"><span>♡</span></div></div><p id="wheelResult" class="result-text">오늘은 어떤 일이 기다리고 있을까?</p><button class="wide-action" id="spinBtn">SPIN THE WHEEL <span>⟳</span></button></article>
+  <article class="panel prompt-panel"><div class="panel-head"><span>02 / SCENARIO GENERATOR</span><span>AI SIMULATION</span></div><div class="prompt-display"><span class="prompt-tag">RANDOM SCENARIO</span><p id="scenarioText">버튼을 누르면 성지와의 랜덤 상황이 생성돼.</p></div><button class="wide-action" id="scenarioBtn">GENERATE SCENARIO <span>✧</span></button></article>
+  <article class="panel secret-panel"><div class="panel-head"><span>03 / LOCKED FILE</span><span>ACCESS LEVEL : ?</span></div><div class="lock-icon">⌑</div><h3>There is something<br>only you can find.</h3><p>숨겨진 기록을 열어 봐.</p><button class="pill ghost" data-open="secretModal">UNLOCK FILE ↗</button></article>
+ </div>
+</section>
+<footer><a class="brand" href="#home">LOOKISM<span>YUKSEONGJI DREAM ARCHIVE</span></a><span>MADE OF MEMORIES & LITTLE MAGIC</span><a href="#home">BACK TO TOP ↑</a><small>UNOFFICIAL FANMADE DREAM SITE · NOT AFFILIATED WITH THE ORIGINAL WORK</small></footer>
+</main>
+
+<div class="modal" id="memoryModal"><div class="modal-box"><button class="close" data-close>×</button><p class="micro">NEW RECORD / MEMORY</p><h3>기억을 저장할까?</h3><input id="memoryTitle" placeholder="기억의 제목"><textarea id="memoryBody" placeholder="이 순간을 기록해 줘."></textarea><button class="pill primary" id="addMemory">SAVE MEMORY ↗</button></div></div>
+<div class="modal" id="storyModal"><div class="modal-box"><button class="close" data-close>×</button><p class="micro">STORY DATABASE</p><h3>아직 쓰이지 않은 이야기</h3><p class="modal-copy">첫 만남, 비 오는 날, 늦은 밤의 전화. 이곳에는 네가 원하는 어떤 이야기도 들어갈 수 있어.</p><div class="modal-tags"><span>01 FIRST MEETING</span><span>02 DAILY LIFE</span><span>03 WHAT IF?</span></div></div></div>
+<div class="modal" id="galleryModal"><div class="modal-box"><button class="close" data-close>×</button><p class="micro">VISUAL ARCHIVE</p><h3>Gallery is waiting.</h3><p class="modal-copy">나중에 좋아하는 이미지와 캡처를 추가할 수 있는 갤러리 공간이야. 사진 업로드 기능은 다음 버전에서 연결할 수 있어.</p><div class="gallery-placeholder">＋<span>YOUR IMAGE COLLECTION</span></div></div></div>
+<div class="modal" id="secretModal"><div class="modal-box"><button class="close" data-close>×</button><p class="micro">ENCRYPTED FILE / 404</p><h3>비밀 기록 보관함</h3><p class="modal-copy">암호를 입력하면 숨겨진 문장이 나타나.</p><input id="secretInput" placeholder="HINT : 그의 이름 (영문 소문자)"><button class="pill primary" id="unlockBtn">UNLOCK ↗</button><p id="secretAnswer" class="secret-answer"></p></div></div>
+<div class="toast" id="toast">MEMORY SAVED ✓</div>
+<script src="script.js"></script>
+</body></html>
